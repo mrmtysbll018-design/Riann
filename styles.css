@@ -1,0 +1,117 @@
+:root {
+  --bg: #edf0f3;
+  --bg-alt: #dde3ea;
+  --navy: #16233b;
+  --text-2: #2c3a52;
+  --text-3: #3b475c;
+  --muted: #4a5568;
+  --gold: #8a6122;
+  --accent: #d4a853; /* accent on dark sections: #D4A853 | #E8C27A | #9FB7D9 */
+  --on-dark: #c9d2dd;
+  --on-dark-muted: #9aa8bc;
+  --rule: #b8c1cd;
+  --rule-strong: #9aa6b5;
+  --rule-dark: #3a4a66;
+  --display: "Bricolage Grotesque", "Public Sans", sans-serif;
+  --body: "Public Sans", "Helvetica Neue", Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--navy);
+  font-family: var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { font-family: var(--display); }
+a { color: var(--navy); }
+a:hover { color: var(--gold); }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { max-width: 1200px; margin: 0 auto; padding-left: 48px; padding-right: 48px; }
+.dark { background: var(--navy); color: var(--bg); }
+.dark a { color: var(--bg); }
+.dark a:hover { color: var(--accent); }
+
+h2.section-title { margin: 0 0 48px; font-size: 40px; font-weight: 700; letter-spacing: -0.02em; }
+
+/* Header */
+.site-header { padding-top: 28px; padding-bottom: 28px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+.brand { font-family: var(--display); font-weight: 800; font-size: 20px; letter-spacing: -0.01em; }
+.site-nav { display: flex; gap: 28px; font-size: 15px; font-weight: 500; }
+.site-nav a { text-decoration: none; padding: 12px 0; }
+
+/* Hero */
+.hero { padding-top: 72px; padding-bottom: 96px; }
+.hero .role { margin: 0 0 20px; font-size: 18px; color: var(--muted); }
+.hero h1 { margin: 0; font-size: 104px; line-height: 0.95; font-weight: 800; letter-spacing: -0.035em; max-width: 1000px; }
+.hero-cols { margin-top: 64px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: end; }
+.hero-cols p { margin: 0; font-size: 20px; line-height: 1.6; color: var(--text-2); max-width: 560px; }
+.actions { display: flex; gap: 16px; flex-wrap: wrap; justify-content: flex-end; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; text-decoration: none; font-weight: 600; font-size: 16px; border-radius: 26px; border: 1.5px solid var(--navy); }
+.btn-primary { background: var(--navy); color: var(--bg); }
+.btn-primary:hover { color: var(--bg); background: #0e1829; }
+.btn-ghost:hover { background: var(--navy); color: var(--bg); }
+
+/* Scope */
+#scope .wrap { padding-top: 88px; padding-bottom: 88px; }
+#scope h2 { max-width: 720px; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.stat { border-top: 2px solid var(--accent); padding-top: 24px; }
+.stat-num { font-family: var(--display); font-size: 88px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: var(--accent); }
+.stat p { margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: var(--on-dark); }
+
+/* How I operate */
+.operate { padding-top: 104px; padding-bottom: 40px; }
+.operate h2 { margin-bottom: 16px; }
+.operate .lede { margin: 0 0 48px; font-size: 18px; line-height: 1.6; color: var(--muted); max-width: 640px; }
+.loop { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.loop li { padding: 24px 20px 24px 0; border-top: 1.5px solid var(--navy); }
+.loop li:last-child { padding-right: 0; }
+.loop .n { font-family: var(--display); font-weight: 700; font-size: 15px; color: var(--gold); }
+.loop h3 { margin: 12px 0 8px; font-size: 22px; font-weight: 700; }
+.loop p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); }
+
+/* What I built */
+#built { padding-top: 96px; padding-bottom: 96px; }
+.built-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
+.built-item { padding: 28px 0; border-top: 1px solid var(--rule); }
+.built-item h3 { margin: 0 0 10px; font-size: 22px; font-weight: 700; }
+.built-item p { margin: 0; font-size: 16px; line-height: 1.65; color: var(--text-3); }
+
+/* Career */
+#path { background: var(--bg-alt); }
+#path .wrap { padding-top: 96px; padding-bottom: 96px; }
+.career { list-style: none; margin: 0; padding: 0; }
+.career li { padding: 32px 0; border-top: 1px solid var(--rule-strong); }
+.career li:first-child { border-top: 1.5px solid var(--navy); }
+.career h3 { margin: 0 0 6px; font-size: 26px; font-weight: 700; }
+.career .where { margin: 0 0 12px; font-size: 16px; color: var(--muted); }
+.career .desc { margin: 0; font-size: 16px; line-height: 1.65; color: var(--text-3); max-width: 680px; }
+
+/* Testimonials */
+.quotes { padding-top: 104px; padding-bottom: 104px; }
+.quote-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; }
+figure { margin: 0; }
+blockquote { margin: 0; font-family: var(--display); font-size: 28px; line-height: 1.35; font-weight: 500; letter-spacing: -0.01em; }
+figcaption { margin-top: 20px; font-size: 15px; color: var(--muted); }
+
+/* Contact */
+.contact-cols { padding-top: 96px; padding-bottom: 96px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: end; }
+.contact-cols h2 { margin: 0 0 16px; font-size: 56px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+.contact-cols p { margin: 0; font-size: 18px; line-height: 1.6; color: var(--on-dark); max-width: 480px; }
+.contact-list { display: flex; flex-direction: column; gap: 4px; font-size: 18px; }
+.contact-list a { padding: 12px 0; border-bottom: 1px solid var(--rule-dark); text-decoration: none; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.contact-list .label { color: var(--on-dark-muted); font-size: 15px; }
+.site-footer { padding-top: 0; padding-bottom: 40px; font-size: 14px; color: var(--on-dark-muted); }
+
+@media (max-width: 820px) {
+  .wrap { padding-left: 24px; padding-right: 24px; }
+  .hero h1 { font-size: 56px; }
+  .hero-cols, .stats, .loop, .built-grid, .quote-grid, .contact-cols { grid-template-columns: minmax(0, 1fr); }
+  .actions { justify-content: flex-start; }
+  .loop li { padding-right: 0; }
+}
